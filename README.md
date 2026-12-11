@@ -1,5 +1,7 @@
 # 📚 برنامه‌ریز مطالعه هوشمند — AtillAI Study Planner
 
+![محیط اپ](docs/screenshot.png)
+
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-orange.svg)](pyproject.toml)
