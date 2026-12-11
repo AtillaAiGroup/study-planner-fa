@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atillai-study-planner"
+version = "0.1.0"
+description = "Persian-first study planner: subjects, exam dates, SM-2 spaced-repetition flashcards, rule-based daily plan and progress stats. SQLite, zero dependencies, built-in Persian RTL web UI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "AtillAI", email = "info@atillai.ir" },
+]
+keywords = ["persian", "farsi", "study-planner", "spaced-repetition", "sm-2", "flashcards", "sqlite", "rtl"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Natural Language :: Persian",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+atillai-study = "atillai_study_planner.cli:main"
+
+[project.urls]
+Homepage = "https://atillai.ir"
+Repository = "https://github.com/AtillaAiGroup/study-planner-fa"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
