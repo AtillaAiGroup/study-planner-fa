@@ -2,6 +2,13 @@
 
 ![محیط اپ](docs/screenshot.png)
 
+![Demo subjects: exam countdown and daily plan](docs/assets/results.svg)
+
+![Architecture](docs/assets/architecture.svg)
+
+*Charts are computed from the built-in demo seed (`atillai-study demo`), not
+real study data. Regenerate with `python3 scripts/make_visuals.py`.*
+
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-orange.svg)](pyproject.toml)
